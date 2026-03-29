@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}เกี่ยวกับเรา - ICT12367{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h2 class="display-6">ภาพกิจกรรม</h2>
+    <hr class="w-25 mx-auto">
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4 col-sm-6">
+        <img src="{% static "img/cola.jpg" %} " class="img-fluid rounded shadow-sm" alt="กิจกรรม 1">
+    </div>
+    <div class="col-md-4 col-sm-6">
+        <img src="{% static "img/kitty-cat.jpeg" %}" class="img-fluid rounded shadow-sm" alt="กิจกรรม 2">
+    </div>
+    <div class="col-md-4 col-sm-6">
+        <img src="{% static "img/lion.jpg" %}" class="img-fluid rounded shadow-sm" alt="กิจกรรม 3">
+    </div>
+    <div class="col-md-4 col-sm-6">
+        <img src="{% static "img/panda.jpg" %}" class="img-fluid rounded shadow-sm" alt="กิจกรรม 4">
+    </div>
+    <div class="col-md-4 col-sm-6">
+        <img src="{% static "img/slots.jpg" %}" class="img-fluid rounded shadow-sm" alt="กิจกรรม 5">
+    </div>
+    <div class="col-md-4 col-sm-6">
+        <img src="{% static "img/wolf.jpg" %}" class="img-fluid rounded shadow-sm" alt="กิจกรรม 6">
+    </div>
+    </div>
+{% endblock %}
+<style>
+    .gallery-img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+</style>
